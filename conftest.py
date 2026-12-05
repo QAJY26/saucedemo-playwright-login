@@ -13,7 +13,6 @@ def browser_type_launch_args(browser_type_launch_args):
         "slow_mo": 2000,
     }
 
-
 # Pytest runs this automatically whenever a test asks for "login_page"
 @pytest.fixture
 def login_page(page):
